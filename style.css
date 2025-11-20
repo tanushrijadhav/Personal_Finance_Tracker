@@ -1,0 +1,253 @@
+/* * {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #f4f7f8;
+  margin: 0;
+  padding: 20px;
+  color: #333;
+}
+
+.container {
+  max-width: 600px;
+  margin: 0 auto;
+  background: white;
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.1);
+}
+
+h1, h2, h3 {
+  margin-bottom: 15px;
+  text-align: center;
+}
+
+.balance {
+  background: #2ecc71;
+  color: white;
+  padding: 20px;
+  border-radius: 8px;
+  margin-bottom: 30px;
+}
+
+#balance {
+  font-size: 2.5rem;
+  margin: 0;
+}
+
+.transaction-form form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+}
+
+.transaction-form input {
+  padding: 10px;
+  font-size: 1rem;
+  flex: 1 1 120px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.transaction-form button {
+  padding: 10px 20px;
+  background: #3498db;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  flex: 1 1 100px;
+  transition: background-color 0.3s ease;
+}
+
+.transaction-form button:hover {
+  background: #2980b9;
+}
+
+.transaction-list ul {
+  list-style-type: none;
+  padding: 0;
+  max-height: 300px;
+  overflow-y: auto;
+  border-top: 1px solid #ddd;
+}
+
+.transaction-list li {
+  padding: 12px 10px;
+  border-bottom: 1px solid #ddd;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.transaction-list li.positive {
+  color: #27ae60;
+}
+
+.transaction-list li.negative {
+  color: #c0392b;
+}
+
+.transaction-list .details {
+  flex: 1;
+}
+
+.transaction-list .amount {
+  font-weight: bold;
+  min-width: 80px;
+  text-align: right;
+} */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #f4f7f8;
+  margin: 0;
+  padding: 15px;
+  color: #333;
+  font-size: 16px;
+}
+
+.container {
+  max-width: 600px;
+  width: 90%;
+  margin: 0 auto;
+  background: white;
+  padding: 25px;
+  border-radius: 8px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.1);
+}
+
+h1 {
+  font-size: 1.8rem;
+  margin-bottom: 15px;
+}
+
+h2 {
+  font-size: 1.4rem;
+  margin-bottom: 12px;
+}
+
+h3 {
+  font-size: 1.6rem;
+  margin: 0;
+}
+
+.balance {
+  background: #2ecc71;
+  color: white;
+  padding: 15px;
+  border-radius: 8px;
+  margin-bottom: 25px;
+  text-align: center;
+}
+
+.transaction-form form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.transaction-form input {
+  padding: 12px;
+  font-size: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  width: 100%;
+}
+
+.transaction-form button {
+  padding: 14px;
+  background: #3498db;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 1.1rem;
+  transition: background-color 0.3s ease;
+}
+
+.transaction-form button:hover {
+  background: #2980b9;
+}
+
+.transaction-list ul {
+  list-style-type: none;
+  padding: 0;
+  max-height: 300px;
+  overflow-y: auto;
+  border-top: 1px solid #ddd;
+}
+
+.transaction-list li {
+  padding: 12px 0;
+  border-bottom: 1px solid #ddd;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.transaction-list li.positive {
+  color: #27ae60;
+}
+
+.transaction-list li.negative {
+  color: #c0392b;
+}
+
+.transaction-list .amount {
+  font-weight: bold;
+  font-size: 1.1rem;
+}
+
+/* Desktop Layout */
+@media (min-width: 768px) {
+  body {
+    padding: 25px;
+    font-size: 17px;
+  }
+
+  .container {
+    padding: 30px;
+  }
+
+  h1 {
+    font-size: 2.2rem;
+  }
+
+  h2 {
+    font-size: 1.6rem;
+  }
+
+  .transaction-form form {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .transaction-form input {
+    flex: 1 1 120px;
+    font-size: 1rem;
+  }
+
+  .transaction-form button {
+    flex: 1 1 150px;
+    padding: 12px;
+  }
+
+  .transaction-list li {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .transaction-list .amount {
+    text-align: right;
+    min-width: 100px;
+  }
+}
